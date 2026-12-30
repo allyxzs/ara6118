@@ -1,0 +1,7 @@
+name: ara6118
+version: 1.0.0
+description: ARA 6118 Guide Trails & Nature leisure agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
